@@ -23,13 +23,23 @@ def main():
     using the ratings in ratings.txt. This program does not prompt
     the user for any input. For more details, see the homework assignment.
     """
-    # add your code below and then delete this comment.
+    num_books = 3
+    num_users = 3
+    matrix = []
+
+    for book in range(num_books):
+        matrix.append([0]*3)
+
+    ratefile = open("small-test-ratings.txt", "r")
+    book_rate = ratefile.readline()
+    while book_rate != "":
+        book_rate = int(ratefile.readline())
+        if book_rate 
+    ratefile.close()
+
+    print(matrix)
 
 
 
 if __name__ == "__main__":
     main()
-
-
-
-
