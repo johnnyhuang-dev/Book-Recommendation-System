@@ -1,6 +1,6 @@
 import math
-from recsys import similarity
 import pytest
+from recsys import similarity
 
 def test_similarity_no_ratings():
     """
