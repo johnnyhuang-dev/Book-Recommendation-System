@@ -10,16 +10,16 @@ def test_similarity_no_ratings():
     careful to check both vectors being all zeros, and one vector 
     being all zeros with the other vector not being all zeros.  
     """
-    num_books = 53
+    num_users = 32
     
-    vector1 = [0]*num_books
-    vector2 = [0]*num_books
+    vector1 = [0]*num_users
+    vector2 = [0]*num_users
     expected = 0
 
     assert (similarity(vector1, vector2)) == pytest.approx(expected)
 
-    vector1 = [0]*num_books
-    vector2 = [1]*num_books
+    vector1 = [0]*num_users
+    vector2 = [1]*num_users
     expected = 0
 
     assert (similarity(vector1, vector2)) == pytest.approx(expected)
@@ -39,10 +39,10 @@ def test_similarity_identical_books():
     # For more info: https://docs.python.org/3/library/math.html#math.isclose
     #
     # Add your code below.  When done, delete this comment.
-    num_books = 32
+    num_users = 32
 
-    vector1 = [1]*num_books
-    vector2 = [1]*num_books
+    vector1 = [1]*num_users
+    vector2 = [1]*num_users
     expected = 1.0
 
     assert math.isclose(similarity(vector1, vector2), expected, abs_tol=0.0001)
@@ -56,11 +56,11 @@ def test_similarity_diff_books():
     1 to 3). 
     """
     # To be written by student.  When done, delete this comment.
-    num_books = 32
+    num_users = 32
 
-    vector1 = [1]*num_books
-    vector2 = [2]*num_books
-    expected = (2*num_books) / (math.sqrt(1*num_books) * math.sqrt(4*num_books))
+    vector1 = [1]*num_users
+    vector2 = [2]*num_users
+    expected = (2*num_users) / (math.sqrt(1*num_users) * math.sqrt(4*num_users))
 
     assert math.isclose(similarity(vector1, vector2), expected, abs_tol=0.0001)
 
