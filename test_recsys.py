@@ -12,9 +12,9 @@ def test_similarity_no_ratings():
     """
     vector1 = [5,4,5]
     vector2 = [0,4,-5]
-    expected = -0.173013
+    expected = (16-25) / (math.sqrt(25+16+25) * math.sqrt(16+25))
 
-    assert similarity(vector1, vector2) == pytest.approx(expected)
+    assert (similarity(vector1, vector2)) == pytest.approx(expected)
 
 def test_similarity_identical_books():
     """
