@@ -60,7 +60,7 @@ def test_similarity_diff_books():
 
     vector1 = [1]*num_books
     vector2 = [2]*num_books
-    expected = (2*32) / (math.sqrt(1*32) * math.sqrt(4*32))
+    expected = (2*num_books) / (math.sqrt(1*num_books) * math.sqrt(4*num_books))
 
     assert math.isclose(similarity(vector1, vector2), expected, abs_tol=0.0001)
 
