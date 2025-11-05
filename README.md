@@ -14,7 +14,7 @@ classmates, other knowledgeable people, books or non-course
 websites (please include a description of discussions with 
 the TA or the instructor):
 
-
+I received no help.
 
 
 Record of Giving Assistance to Others
@@ -23,7 +23,7 @@ I gave the following help, assistance, or ideas to the following
 classmates (please describe what assistance to whom was given 
 by you):
 
-
+I gave no help.
 
 Declaration
 -----------
