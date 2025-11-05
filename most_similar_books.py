@@ -55,7 +55,7 @@ def similar_books(num_books, matrix, titles):
         book_title = titles[book1]
         outfile.write(format_similar_message(book_title, similar_title, max_score))
         outfile.write("\n")
-    #outfile.close()
+    outfile.close()
 
 def main():
     """
